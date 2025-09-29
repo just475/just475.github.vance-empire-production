@@ -1,0 +1,33 @@
+/* Vance Empire Production - About Us Page CSS */
+
+/* General Reset */
+* {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif;}
+body {background: #0c0c0c; color: #f0f0f0; line-height: 1.6;}
+
+/* Header */
+header {display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: #111;}
+header img {height: 50px;}
+nav a {color: #f0f0f0; margin-left: 20px; text-decoration: none; font-weight: 600; transition: color 0.3s;}
+nav a:hover {color: #00cfff;}
+
+/* Hero Section */
+.hero {height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 20px;}
+.hero-content h2 {color: #00cfff; font-size: 2rem; font-weight: 800; margin-bottom: 15px;}
+.hero-content p {max-width: 600px; margin: 0 auto 20px; font-size: 1rem; color: #ddd;}
+
+/* Features Sections */
+.features {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 50px 20px; background: #111;}
+.feature {background: #1a1a1a; border-radius: 10px; padding: 20px; text-align: center; transition: transform 0.3s, box-shadow 0.3s;}
+.feature:hover {transform: translateY(-5px); box-shadow: 0 4px 20px rgba(0,0,0,0.5);}
+.feature h3 {font-size: 1.2rem; margin-bottom: 10px;}
+.feature p {color: #ccc; font-size: 0.95rem;}
+
+/* Call-to-Action */
+.call-to-action {background: #111; text-align: center; padding: 40px 20px;}
+.call-to-action h2 {color: #00cfff; font-size: 1.8rem; margin-bottom: 15px;}
+.call-to-action p {max-width: 600px; margin: 0 auto 15px; color: #ddd; font-size: 1rem;}
+.call-to-action a {background: #00cfff; color: #111; padding: 12px 25px; border-radius: 30px; text-decoration: none; font-weight: 600; transition: background 0.3s;}
+.call-to-action a:hover {background: #00aed6;}
+
+/* Footer */
+footer {background: #0c0c0c; color: #888; text-align: center; padding: 15px; font-size: 0.9rem;}

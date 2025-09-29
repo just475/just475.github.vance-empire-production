@@ -1,0 +1,150 @@
+/* Vance Empire Production Portfolio Page CSS (aligned with other pages) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: #0c0c0c;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #111;
+}
+
+header img {
+    height: 50px;
+}
+
+nav a {
+    color: #f0f0f0;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #00cfff;
+}
+
+.hero {
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    color: #00cfff;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #ddd;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1rem;
+}
+
+.media-gallery {
+    padding: 50px 20px;
+    background: #111;
+    text-align: center;
+}
+
+.media-gallery h2 {
+    color: #00cfff;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.media-gallery p {
+    color: #ccc;
+    max-width: 600px;
+    margin: 0 auto 20px;
+    font-size: 1rem;
+}
+
+.video-gallery, .photo-gallery {
+    display: grid;
+    gap: 20px;
+}
+
+.video-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.photo-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin-top: 30px;
+    gap: 15px;
+}
+
+.video-gallery video, .photo-gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.video-gallery video:hover, .photo-gallery img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+.call-to-action {
+    background: #111;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.call-to-action h2 {
+    color: #00cfff;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.call-to-action p {
+    color: #ddd;
+    max-width: 600px;
+    margin: 0 auto 15px;
+    font-size: 1rem;
+}
+
+.call-to-action a {
+    background: #00cfff;
+    color: #111;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.call-to-action a:hover {
+    background: #00aed6;
+}
+
+footer {
+    background: #0c0c0c;
+    color: #888;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,44 @@
+/* Vance Empire Production - Services Page CSS */
+
+/* General Reset */
+* {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif;}
+body {background: #0c0c0c; color: #f0f0f0; line-height: 1.6;}
+
+/* Header */
+header {display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; background: #111;}
+header img {height: 50px;}
+nav a {color: #f0f0f0; margin-left: 20px; text-decoration: none; font-weight: 600; transition: color 0.3s;}
+nav a:hover {color: #00cfff;}
+
+/* Hero Section */
+.hero {height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 20px; background-size: cover; background-position: center;}
+.hero-content h2 {color: #00cfff; font-size: 2rem; font-weight: 800; margin-bottom: 15px;}
+.hero-content p {max-width: 600px; margin: 0 auto; font-size: 1rem; color: #ddd;}
+
+/* Media Gallery */
+.media-gallery {padding: 50px 20px; background: #111; text-align: center;}
+.media-gallery h2 {color: #00cfff; font-size: 1.8rem; margin-bottom: 15px;}
+.media-gallery p {color: #ccc; max-width: 600px; margin: 0 auto 30px; font-size: 1rem;}
+
+.video-gallery, .photo-gallery {display: grid; gap: 20px;}
+.video-gallery {grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));}
+.photo-gallery {grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 30px;}
+.video-gallery video, .photo-gallery img {width: 100%; border-radius: 10px; transition: transform 0.3s, box-shadow 0.3s;}
+.video-gallery video:hover, .photo-gallery img:hover {transform: scale(1.03); box-shadow: 0 4px 20px rgba(0,0,0,0.5);}
+
+/* Features Sections */
+.features {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 50px 20px; background: #111;}
+.feature {background: #1a1a1a; border-radius: 10px; padding: 20px; text-align: center; transition: transform 0.3s, box-shadow 0.3s;}
+.feature:hover {transform: translateY(-5px); box-shadow: 0 4px 20px rgba(0,0,0,0.5);}
+.feature h3 {font-size: 1.2rem; margin-bottom: 10px;}
+.feature p {color: #ccc; font-size: 0.95rem;}
+
+/* Call-to-Action */
+.call-to-action {background: #111; text-align: center; padding: 40px 20px;}
+.call-to-action h2 {color: #00cfff; font-size: 1.8rem; margin-bottom: 15px;}
+.call-to-action p {max-width: 600px; margin: 0 auto 15px; color: #ddd; font-size: 1rem;}
+.call-to-action a {background: #00cfff; color: #111; padding: 12px 25px; border-radius: 30px; text-decoration: none; font-weight: 600; transition: background 0.3s;}
+.call-to-action a:hover {background: #00aed6;}
+
+/* Footer */
+footer {background: #0c0c0c; color: #888; text-align: center; padding: 15px; font-size: 0.9rem;}

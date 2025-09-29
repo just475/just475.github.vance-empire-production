@@ -1,0 +1,130 @@
+/* Vance Empire Production Contact Page CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: #0c0c0c;
+    color: #f0f0f0;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #111;
+}
+
+header img {
+    height: 50px;
+}
+
+nav a {
+    color: #f0f0f0;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #00cfff;
+}
+
+.hero {
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+
+.hero h2 {
+    color: #00cfff;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #ddd;
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1rem;
+}
+
+.media-gallery {
+    padding: 50px 20px;
+    background: #111;
+    text-align: center;
+}
+
+.media-gallery h2 {
+    color: #00cfff;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.media-gallery p {
+    color: #ccc;
+    max-width: 600px;
+    margin: 0 auto 20px;
+    font-size: 1rem;
+}
+
+form {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+form label {
+    font-weight: 600;
+    color: #f0f0f0;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    background: #0c0c0c;
+    color: #f0f0f0;
+}
+
+form button {
+    background: #00cfff;
+    color: #111;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background: #00aed6;
+}
+
+footer {
+    background: #0c0c0c;
+    color: #888;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+}
